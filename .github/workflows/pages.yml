@@ -27,19 +27,19 @@ jobs:
         uses: DeterminateSystems/nix-installer-action@main
 
       - name: Build PDF with Nix
-        run: nix build .#checkpoint-quadrilemma --print-build-logs
+        run: nix build .#checkpoint-quintilemma --print-build-logs
 
       - name: Prepare site
         run: |
           mkdir -p _site
-          cp result/checkpoint_quadrilemma.pdf _site/
+          cp result/checkpoint_quintilemma.pdf _site/
           cat > _site/index.html <<'HTML'
           <!doctype html>
           <html lang="en">
             <head>
               <meta charset="utf-8">
               <meta name="viewport" content="width=device-width, initial-scale=1">
-              <title>The Consciousness Checkpoint Quadrilemma</title>
+              <title>The Consciousness Checkpoint Quintilemma</title>
               <style>
                 body {
                   margin: 0;
@@ -84,10 +84,10 @@ jobs:
             </head>
             <body>
               <header>
-                <h1>The Consciousness Checkpoint Quadrilemma</h1>
-                <a href="checkpoint_quadrilemma.pdf">Open PDF</a>
+                <h1>The Consciousness Checkpoint Quintilemma</h1>
+                <a href="checkpoint_quintilemma.pdf">Open PDF</a>
               </header>
-              <iframe src="checkpoint_quadrilemma.pdf" title="The Consciousness Checkpoint Quadrilemma PDF"></iframe>
+              <iframe src="checkpoint_quintilemma.pdf" title="The Consciousness Checkpoint Quintilemma PDF"></iframe>
             </body>
           </html>
           HTML
